@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06
+
+- Record Giky API's published Seedance 2.5 USD per output second by resolution.
+- Leave the existing model-vendor check dates and other provider records as-is.
+
 All notable updates to this Seedance 2.5 API pricing tracker will be documented in this file.
 
 This project tracks public pricing availability only. Unpublished pricing should remain marked as `not_published`.
