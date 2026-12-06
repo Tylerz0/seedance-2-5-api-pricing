@@ -5,11 +5,11 @@
     "model_family": "Seedance",
     "status": "actively_monitoring",
     "official_pricing_status": "not_published",
-    "third_party_pricing_status": "not_published",
-    "last_updated": "2026-06-25",
+    "third_party_pricing_status": "published",
+    "last_updated": "2026-12-06",
     "live_tracker_url": "https://videoapicost.com/seedance-2-5-pricing",
     "repository_url": "https://github.com/Tylerz0/seedance-2-5-api-pricing",
-    "description": "Public watchlist for Seedance 2.5 API availability and pricing. Official Seedance 2.5 API pricing has not been publicly published yet. Seedance 2.0 pricing may be used only as a temporary baseline, not as a forecast for Seedance 2.5 pricing."
+    "description": "Public watchlist for Seedance 2.5 API availability and pricing. Provider-published prices are separate from original model-vendor rates. Seedance 2.0 remains a historical planning baseline."
   },
   "methodology": {
     "pricing_policy": "Only public pricing from official documentation, provider pages, or provider API pricing pages should be recorded as published pricing.",
@@ -189,6 +189,39 @@
       "last_checked": "2026-06-25",
       "confidence": "pending_public_source",
       "notes": "No public Seedance 2.5 listing or pricing has been recorded for EvoLink yet."
+    },
+    {
+      "provider": "Giky API",
+      "provider_type": "api_provider",
+      "model": "Seedance 2.5",
+      "model_family": "Seedance",
+      "availability_status": "available",
+      "api_status": "available",
+      "pricing_status": "published",
+      "billing_type": "per_second",
+      "currency": "USD",
+      "price_per_second_usd": null,
+      "price_per_second_usd_by_resolution": {
+        "480p": 0.2439,
+        "720p": 0.4878,
+        "1080p": 1.2195
+      },
+      "price_per_video_usd": null,
+      "price_per_1m_tokens_usd": null,
+      "minimum_price_usd": null,
+      "maximum_price_usd": null,
+      "supported_resolutions": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "unsupported_resolutions": [],
+      "source_url": "https://gikyapi.com/api/catalog",
+      "monitoring_url": "https://gikyapi.com/docs/",
+      "source_type": "provider_page_or_docs",
+      "last_checked": "2026-12-06",
+      "confidence": "public_provider_source",
+      "notes": "Exact catalog slug: seedance-2-5. Fixed USD per output second at each listed resolution, for baseline text-to-video and image-to-video rows. 5s at 720p quotes USD 2.439. The catalog can be read without credentials. Task creation is paid and requires a Bearer key. No generation or settlement was tested."
     }
   ],
   "disclaimer": {

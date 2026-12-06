@@ -2,7 +2,7 @@
 
 This repository tracks public API pricing availability for ByteDance’s **Seedance 2.5** video generation model.
 
-Official Seedance 2.5 API pricing has not been publicly published yet. Until public pricing becomes available, this tracker monitors official and third-party provider listings and uses Seedance 2.0 pricing only as a temporary baseline for budget planning.
+This tracker separates model-vendor pricing from public third-party provider rates. A provider-published Seedance 2.5 rate is now recorded. The Seedance 2.0 table is retained as a historical planning reference.
 
 Live tracker: [Seedance 2.5 API Pricing Tracker](https://videoapicost.com/seedance-2-5-pricing)
 
@@ -12,9 +12,9 @@ Live tracker: [Seedance 2.5 API Pricing Tracker](https://videoapicost.com/seedan
 
 | Item                              | Status                                    |
 | --------------------------------- | ----------------------------------------- |
-| Official Seedance 2.5 API pricing | Not published                             |
-| Third-party provider pricing      | Not published                             |
-| Cost calculator                   | Pending until public pricing is available |
+| Official Seedance 2.5 API pricing | No current check in this update           |
+| Third-party provider pricing      | Published for Giky API                    |
+| Cost calculator                   | Live calculator update pending            |
 | Temporary baseline                | Seedance 2.0 pricing                      |
 | Tracking status                   | Actively monitoring                       |
 
@@ -32,6 +32,7 @@ We monitor whether major API platforms and providers publish Seedance 2.5 availa
 | PiAPI                 | Monitoring          | Not published  |
 | Kie.ai                | Monitoring          | Not published  |
 | EvoLink               | Monitoring          | Not published  |
+| Giky API              | Public API docs     | [USD per second by resolution](https://gikyapi.com/api/catalog) |
 
 Provider status is updated only when public information becomes available. We do not estimate or invent Seedance 2.5 pricing before official or provider-published rates are available.
 
@@ -39,7 +40,7 @@ Provider status is updated only when public information becomes available. We do
 
 ## Seedance 2.0 Baseline
 
-Seedance 2.5 pricing is not available yet. For temporary budget planning, Seedance 2.0 pricing can be used as a reference baseline.
+Use the checked Seedance 2.5 rate for the listed provider and resolution. Seedance 2.0 pricing remains available as a historical reference.
 
 This baseline should not be treated as a forecast for Seedance 2.5 pricing. Actual Seedance 2.5 costs may differ depending on provider, resolution, model tier, billing unit, and API availability.
 
